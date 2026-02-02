@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Provenderie Yawal - Contactez-nous a Cotonou</title>
+    <meta name="description" content="Contactez Provenderie Yawal a Cotonou. Telephone, WhatsApp, email. Nous sommes a votre disposition pour tous vos besoins en elevage.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">&#x1F414;</div>
+            <span class="logo-text">Provenderie <span>Yawal</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="formation.html">Formation</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="nav-cta active">Contactez-nous</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Contactez-Nous</h1>
+        <p>Notre equipe est a votre disposition pour repondre a toutes vos questions</p>
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span>/</span>
+            <span>Contact</span>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2>Nos Coordonnees</h2>
+                <p>N'hesitez pas a nous contacter par le moyen qui vous convient le mieux. Nous vous repondrons dans les plus brefs delais.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x1F4CD;</div>
+                        <div class="contact-item-content">
+                            <h4>Adresse</h4>
+                            <p>Fifadji, Von Roitelet<br>Cotonou, Republique du Benin</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x1F4DE;</div>
+                        <div class="contact-item-content">
+                            <h4>Telephone</h4>
+                            <p>
+                                <a href="tel:+22901663153">+229 01 66 31 53 58</a><br>
+                                <a href="tel:+22901607417">+229 01 60 74 17 85</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x1F4AC;</div>
+                        <div class="contact-item-content">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/22901663153">+229 01 66 31 53 58</a><br>Disponible 7j/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x2709;&#xFE0F;</div>
+                        <div class="contact-item-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:fawazdeenbabatundefagbohoun@gmail.com">fawazdeenbabatundefagbohoun@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x1F3E2;</div>
+                        <div class="contact-item-content">
+                            <h4>N&#xB0; IFU</h4>
+                            <p>02023219963002</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">&#x1F552;</div>
+                        <div class="contact-item-content">
+                            <h4>Horaires d'Ouverture</h4>
+                            <p>Lundi - Samedi : 8h00 - 18h00<br>Dimanche : Sur rendez-vous</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <h3>Envoyez-nous un Message</h3>
+                <p>Remplissez le formulaire ci-dessous et nous vous repondrons dans les plus brefs delais.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom Complet *</label>
+                            <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="telephone">Telephone *</label>
+                            <input type="tel" id="telephone" name="telephone" required placeholder="Votre numero">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Votre email">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Souhaite</label>
+                        <select id="service" name="service">
+                            <option value="">Selectionnez un service</option>
+                            <option value="provende">Achat de Provendes</option>
+                            <option value="matieres">Matieres Premieres</option>
+                            <option value="accessoires">Accessoires d'Elevage</option>
+                            <option value="poussins">Poussins</option>
+                            <option value="formation">Formation en Elevage</option>
+                            <option value="projet">Montage de Projet</option>
+                            <option value="conseil">Conseil & Suivi</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Decrivez votre besoin..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        &#x1F4E4; Envoyer le Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="service-detail" style="padding: 40px 5%;">
+        <div class="section-header">
+            <span class="section-tag">Localisation</span>
+            <h2 class="section-title">Comment Nous Trouver</h2>
+            <p class="section-desc">Nous sommes situes a Fifadji, pres de Von Roitelet, a Cotonou.</p>
+        </div>
+        <div style="max-width: 1200px; margin: 0 auto; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.8647741744573!2d2.3881!3d6.3733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMjInMjMuOSJOIDLCsDIzJzE3LjIiRQ!5e0!3m2!1sfr!2sbj!4v1234567890123"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Quick Contact Options -->
+    <section class="products" style="padding-top: 60px;">
+        <div class="section-header">
+            <span class="section-tag">Contact Rapide</span>
+            <h2 class="section-title">Choisissez Votre Mode de Contact</h2>
+            <p class="section-desc">Contactez-nous directement par le canal qui vous convient le mieux.</p>
+        </div>
+        <div class="products-showcase" style="max-width: 1000px;">
+            <div class="product-card" style="text-align: center;">
+                <div class="product-image" style="background: #25D366;">&#x1F4AC;</div>
+                <div class="product-content">
+                    <h3>WhatsApp</h3>
+                    <p>Contactez-nous instantanement sur WhatsApp pour une reponse rapide.</p>
+                    <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20avoir%20des%20informations." class="product-btn" style="background: #25D366;">&#x1F4AC; Ouvrir WhatsApp</a>
+                </div>
+            </div>
+            <div class="product-card" style="text-align: center;">
+                <div class="product-image" style="background: var(--primary);">&#x1F4DE;</div>
+                <div class="product-content">
+                    <h3>Appel Telephonique</h3>
+                    <p>Appelez-nous directement pour discuter de vos besoins.</p>
+                    <a href="tel:+22901663153" class="product-btn">&#x1F4DE; Appeler Maintenant</a>
+                </div>
+            </div>
+            <div class="product-card" style="text-align: center;">
+                <div class="product-image" style="background: var(--secondary);">&#x2709;&#xFE0F;</div>
+                <div class="product-content">
+                    <h3>Email</h3>
+                    <p>Envoyez-nous un email detaille pour vos demandes complexes.</p>
+                    <a href="mailto:fawazdeenbabatundefagbohoun@gmail.com" class="product-btn" style="background: var(--secondary);">&#x2709;&#xFE0F; Envoyer un Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Pret a Demarrer Votre Projet ?</h2>
+        <p>Que vous soyez debutant ou eleveur confirme, notre equipe est la pour vous accompagner.</p>
+        <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20discuter%20de%20mon%20projet%20d%27elevage." class="btn">&#x1F4AC; Discutons de Votre Projet</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">&#x1F414;</div>
+                    <span class="logo-text">Provenderie <span>Yawal</span></span>
+                </a>
+                <p>Votre partenaire de confiance pour tous vos besoins en elevage. Qualite, expertise et accompagnement personnalise depuis plus de 10 ans.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/22901663153" title="WhatsApp">&#x1F4AC;</a>
+                    <a href="#" title="Facebook">&#x1F4D8;</a>
+                    <a href="mailto:fawazdeenbabatundefagbohoun@gmail.com" title="Email">&#x2709;&#xFE0F;</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#provendes">Vente de Provendes</a></li>
+                    <li><a href="services.html#matieres-premieres">Matieres Premieres</a></li>
+                    <li><a href="services.html#accessoires">Accessoires</a></li>
+                    <li><a href="services.html#poussins">Distribution Poussins</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Accompagnement</h4>
+                <ul>
+                    <li><a href="formation.html">Formation Elevage</a></li>
+                    <li><a href="services.html#projets">Montage de Projets</a></li>
+                    <li><a href="services.html#conseil">Conseil Technique</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+22901663153">&#x1F4DE; 01 66 31 53 58</a></li>
+                    <li><a href="tel:+22901607417">&#x1F4DE; 01 60 74 17 85</a></li>
+                    <li><a href="mailto:fawazdeenbabatundefagbohoun@gmail.com">&#x2709;&#xFE0F; Email</a></li>
+                    <li><a href="contact.html">&#x1F4CD; Fifadji, Cotonou</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#xA9; 2025 Provenderie Yawal. Tous droits reserves. | IFU: 02023219963002</p>
+            <div class="footer-legal">
+                <a href="#">Mentions Legales</a>
+                <a href="#">Politique de Confidentialite</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20avoir%20des%20informations." class="whatsapp-float" title="Contactez-nous sur WhatsApp">
+        &#x1F4AC;
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

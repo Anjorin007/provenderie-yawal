@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits | Provenderie Yawal - Provendes et Matieres Premieres</title>
+    <meta name="description" content="Decouvrez notre gamme complete de provendes, matieres premieres, poussins et accessoires d'elevage. Qualite garantie.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">&#x1F414;</div>
+            <span class="logo-text">Provenderie <span>Yawal</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="produits.html" class="active">Produits</a></li>
+            <li><a href="formation.html">Formation</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="nav-cta">Contactez-nous</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Nos Produits</h1>
+        <p>Une gamme complete de produits de qualite pour reussir votre elevage</p>
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span>/</span>
+            <span>Produits</span>
+        </div>
+    </header>
+
+    <!-- Provendes Section -->
+    <section class="products" id="provendes">
+        <div class="section-header">
+            <span class="section-tag">Provendes</span>
+            <h2 class="section-title">Aliments Complets pour Volailles</h2>
+            <p class="section-desc">Des formulations optimisees pour chaque etape de croissance de vos animaux.</p>
+        </div>
+        <div class="products-showcase">
+            <div class="product-card">
+                <div class="product-image">&#x1F414;</div>
+                <span class="product-badge">Populaire</span>
+                <div class="product-content">
+                    <h3>Provende Poulet de Chair - Demarrage</h3>
+                    <p>Aliment starter haute energie pour les poussins de 0 a 3 semaines. Favorise une croissance rapide.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Poulet de Chair - Demarrage')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F414;</div>
+                <div class="product-content">
+                    <h3>Provende Poulet de Chair - Croissance</h3>
+                    <p>Aliment croissance equilibre pour poulets de 3 a 6 semaines. Optimise le gain de poids.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Poulet de Chair - Croissance')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F414;</div>
+                <div class="product-content">
+                    <h3>Provende Poulet de Chair - Finition</h3>
+                    <p>Aliment finition pour poulets de 6 semaines et plus. Ameliore la qualite de la viande.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Poulet de Chair - Finition')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F95A;</div>
+                <span class="product-badge">Best-seller</span>
+                <div class="product-content">
+                    <h3>Provende Pondeuses</h3>
+                    <p>Formulation speciale pour maximiser la production d'oeufs et la qualite de la coquille.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Pondeuses')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F983;</div>
+                <div class="product-content">
+                    <h3>Provende Pintades</h3>
+                    <p>Aliment adapte aux besoins nutritionnels specifiques des pintades.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Pintades')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F983;</div>
+                <div class="product-content">
+                    <h3>Provende Dindons</h3>
+                    <p>Formulation riche en proteines pour une croissance optimale des dindons.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Provende Dindons')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Matieres Premieres Section -->
+    <section class="products" style="background: var(--white);" id="matieres-premieres">
+        <div class="section-header">
+            <span class="section-tag">Matieres Premieres</span>
+            <h2 class="section-title">Ingredients pour Vos Provendes</h2>
+            <p class="section-desc">Tous les ingredients necessaires pour fabriquer vos propres aliments.</p>
+        </div>
+        <div class="products-showcase">
+            <div class="product-card">
+                <div class="product-image">&#x1F33D;</div>
+                <span class="product-badge">Populaire</span>
+                <div class="product-content">
+                    <h3>Mais Jaune</h3>
+                    <p>Mais de qualite superieure, source d'energie principale pour vos formulations.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Mais Jaune')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F33D;</div>
+                <div class="product-content">
+                    <h3>Mais Blanc</h3>
+                    <p>Mais blanc de premiere qualite pour vos formulations specifiques.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Mais Blanc')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1FAD8;</div>
+                <span class="product-badge">Best-seller</span>
+                <div class="product-content">
+                    <h3>Tourteau de Soja</h3>
+                    <p>Source de proteines vegetales de haute qualite pour une croissance optimale.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Tourteau de Soja')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F41F;</div>
+                <div class="product-content">
+                    <h3>Farine de Poisson</h3>
+                    <p>Riche en proteines et acides amines essentiels pour une nutrition complete.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Farine de Poisson')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F33E;</div>
+                <div class="product-content">
+                    <h3>Son de Ble</h3>
+                    <p>Source de fibres et nutriments pour equilibrer vos formulations.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Son de Ble')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F48A;</div>
+                <div class="product-content">
+                    <h3>Concentre Mineral Vitamine (CMV)</h3>
+                    <p>Complement indispensable pour une alimentation equilibree et complete.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Concentre Mineral Vitamine')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Poussins Section -->
+    <section class="products" id="poussins">
+        <div class="section-header">
+            <span class="section-tag">Poussins</span>
+            <h2 class="section-title">Poussins d'un Jour et Sujets</h2>
+            <p class="section-desc">Des souches performantes, vaccinees et en parfaite sante.</p>
+        </div>
+        <div class="products-showcase">
+            <div class="product-card">
+                <div class="product-image">&#x1F423;</div>
+                <span class="product-badge">Populaire</span>
+                <div class="product-content">
+                    <h3>Poussins Chair - Cobb 500</h3>
+                    <p>Souche a croissance rapide et excellent indice de conversion alimentaire.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Poussins Chair - Cobb 500')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F423;</div>
+                <div class="product-content">
+                    <h3>Poussins Chair - Ross 308</h3>
+                    <p>Souche robuste avec d'excellentes performances de croissance.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Poussins Chair - Ross 308')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F424;</div>
+                <span class="product-badge">Best-seller</span>
+                <div class="product-content">
+                    <h3>Poulettes Pondeuses - Lohmann</h3>
+                    <p>Excellente productivite et qualite des oeufs. Prete a pondre.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Poulettes Pondeuses - Lohmann')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F424;</div>
+                <div class="product-content">
+                    <h3>Poulettes Pondeuses - Hy-Line</h3>
+                    <p>Souche productive et resistante pour une ponte prolongee.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Poulettes Pondeuses - Hy-Line')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F426;</div>
+                <div class="product-content">
+                    <h3>Pintadeaux</h3>
+                    <p>Pintadeaux d'un jour vaccines et vigoureux.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Pintadeaux')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F983;</div>
+                <div class="product-content">
+                    <h3>Dindonneaux</h3>
+                    <p>Dindonneaux de souches performantes pour elevage de chair.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Dindonneaux')" class="product-btn">&#x1F4DE; Reserver</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessoires Section -->
+    <section class="products" style="background: var(--white);" id="accessoires">
+        <div class="section-header">
+            <span class="section-tag">Accessoires</span>
+            <h2 class="section-title">Equipements d'Elevage</h2>
+            <p class="section-desc">Tout le materiel necessaire pour equiper votre exploitation.</p>
+        </div>
+        <div class="products-showcase">
+            <div class="product-card">
+                <div class="product-image">&#x1F4A7;</div>
+                <span class="product-badge">Populaire</span>
+                <div class="product-content">
+                    <h3>Abreuvoir Automatique</h3>
+                    <p>Abreuvoir a pipette ou a cloche pour une distribution d'eau hygienique.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Abreuvoir Automatique')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F37D;&#xFE0F;</div>
+                <div class="product-content">
+                    <h3>Mangeoire Lineaire</h3>
+                    <p>Mangeoire en plastique ou metal, differentes tailles disponibles.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Mangeoire Lineaire')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F4A1;</div>
+                <span class="product-badge">Essentiel</span>
+                <div class="product-content">
+                    <h3>Lampe Chauffante</h3>
+                    <p>Lampe infrarouge pour le chauffage des poussins. Puissance 150W-250W.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Lampe Chauffante')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F95A;</div>
+                <div class="product-content">
+                    <h3>Pondoir</h3>
+                    <p>Pondoir individuel ou collectif pour une collecte facile des oeufs.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Pondoir')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F527;</div>
+                <span class="product-badge">Nouveau</span>
+                <div class="product-content">
+                    <h3>Kit Demarrage Elevage</h3>
+                    <p>Pack complet avec abreuvoirs, mangeoires et accessoires essentiels.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Kit Demarrage Elevage')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F321;&#xFE0F;</div>
+                <div class="product-content">
+                    <h3>Thermometre Hygrometre</h3>
+                    <p>Pour surveiller la temperature et l'humidite de votre batiment.</p>
+                    <span class="product-price">Contactez-nous pour le prix</span>
+                    <a href="#" onclick="orderProduct('Thermometre Hygrometre')" class="product-btn">&#x1F4DE; Commander</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Vous ne Trouvez pas ce que Vous Cherchez ?</h2>
+        <p>Contactez-nous pour une demande personnalisee. Nous pouvons sourcer tout produit lie a l'elevage.</p>
+        <a href="contact.html" class="btn">&#x1F4DE; Contactez-nous</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">&#x1F414;</div>
+                    <span class="logo-text">Provenderie <span>Yawal</span></span>
+                </a>
+                <p>Votre partenaire de confiance pour tous vos besoins en elevage. Qualite, expertise et accompagnement personnalise depuis plus de 10 ans.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/22901663153" title="WhatsApp">&#x1F4AC;</a>
+                    <a href="#" title="Facebook">&#x1F4D8;</a>
+                    <a href="mailto:fawazdeenbabatundefagbohoun@gmail.com" title="Email">&#x2709;&#xFE0F;</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#provendes">Vente de Provendes</a></li>
+                    <li><a href="services.html#matieres-premieres">Matieres Premieres</a></li>
+                    <li><a href="services.html#accessoires">Accessoires</a></li>
+                    <li><a href="services.html#poussins">Distribution Poussins</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Accompagnement</h4>
+                <ul>
+                    <li><a href="formation.html">Formation Elevage</a></li>
+                    <li><a href="services.html#projets">Montage de Projets</a></li>
+                    <li><a href="services.html#conseil">Conseil Technique</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+22901663153">&#x1F4DE; 01 66 31 53 58</a></li>
+                    <li><a href="tel:+22901607417">&#x1F4DE; 01 60 74 17 85</a></li>
+                    <li><a href="mailto:fawazdeenbabatundefagbohoun@gmail.com">&#x2709;&#xFE0F; Email</a></li>
+                    <li><a href="contact.html">&#x1F4CD; Fifadji, Cotonou</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#xA9; 2025 Provenderie Yawal. Tous droits reserves. | IFU: 02023219963002</p>
+            <div class="footer-legal">
+                <a href="#">Mentions Legales</a>
+                <a href="#">Politique de Confidentialite</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20commander%20des%20produits." class="whatsapp-float" title="Contactez-nous sur WhatsApp">
+        &#x1F4AC;
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

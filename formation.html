@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation en Elevage | Provenderie Yawal - Devenez Eleveur Professionnel</title>
+    <meta name="description" content="Formations pratiques en aviculture : elevage de poulets de chair, pondeuses, pintades. Certificat delivre. Accompagnement post-formation.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">&#x1F414;</div>
+            <span class="logo-text">Provenderie <span>Yawal</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="formation.html" class="active">Formation</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="nav-cta">Contactez-nous</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Formation en Elevage</h1>
+        <p>Devenez un eleveur professionnel grace a nos formations pratiques et completes</p>
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span>/</span>
+            <span>Formation</span>
+        </div>
+    </header>
+
+    <!-- Formation Section -->
+    <section class="formation">
+        <div class="formation-wrapper">
+            <div class="formation-content">
+                <span class="section-tag">Formation & Accompagnement</span>
+                <h2>Devenez un Eleveur Professionnel</h2>
+                <p>Nos formations pratiques vous donnent toutes les cles pour reussir votre projet d'elevage, de la conception a la commercialisation.</p>
+                <ul class="formation-list">
+                    <li>
+                        <div class="formation-list-icon">&#x1F4D6;</div>
+                        <div class="formation-list-content">
+                            <h4>Formation Theorique</h4>
+                            <p>Bases de l'aviculture, nutrition animale, gestion sanitaire et economique.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="formation-list-icon">&#x1F3E0;</div>
+                        <div class="formation-list-content">
+                            <h4>Formation Pratique</h4>
+                            <p>Visite de fermes modeles, mise en situation reelle et travaux pratiques.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="formation-list-icon">&#x1F4C8;</div>
+                        <div class="formation-list-content">
+                            <h4>Suivi Post-Formation</h4>
+                            <p>Accompagnement dans le lancement de votre projet et conseils personnalises.</p>
+                        </div>
+                    </li>
+                </ul>
+                <a href="#" onclick="registerFormation()" class="btn btn-primary">&#x1F393; S'inscrire a une Formation</a>
+            </div>
+            <div class="formation-visual">
+                <div class="formation-card">
+                    <h3>Prochaine Session</h3>
+                    <p>Rejoignez notre prochaine session de formation et lancez votre activite d'elevage avec confiance.</p>
+                    <div class="formation-features">
+                        <div class="formation-feature">&#x2713; Certificat delivre</div>
+                        <div class="formation-feature">&#x2713; Support de cours</div>
+                        <div class="formation-feature">&#x2713; Visite terrain</div>
+                        <div class="formation-feature">&#x2713; Groupe WhatsApp</div>
+                        <div class="formation-feature">&#x2713; Formateurs experts</div>
+                        <div class="formation-feature">&#x2713; Attestation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programmes de Formation -->
+    <section class="products" style="background: var(--cream);">
+        <div class="section-header">
+            <span class="section-tag">Nos Programmes</span>
+            <h2 class="section-title">Choisissez Votre Formation</h2>
+            <p class="section-desc">Des programmes adaptes a tous les niveaux et a tous les types d'elevage.</p>
+        </div>
+        <div class="products-showcase">
+            <div class="product-card">
+                <div class="product-image">&#x1F414;</div>
+                <span class="product-badge">Populaire</span>
+                <div class="product-content">
+                    <h3>Elevage de Poulets de Chair</h3>
+                    <p>Maitrisez toutes les techniques pour elever des poulets de chair de qualite et rentables.</p>
+                    <span class="product-price">Programme complet</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F95A;</div>
+                <span class="product-badge">Best-seller</span>
+                <div class="product-content">
+                    <h3>Elevage de Pondeuses</h3>
+                    <p>Apprenez a optimiser la production d'oeufs et a gerer un elevage de poules pondeuses.</p>
+                    <span class="product-price">Programme complet</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F426;</div>
+                <div class="product-content">
+                    <h3>Elevage de Pintades</h3>
+                    <p>Specialisez-vous dans l'elevage de pintades, une activite rentable et recherchee.</p>
+                    <span class="product-price">Programme complet</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F4BC;</div>
+                <span class="product-badge">Nouveau</span>
+                <div class="product-content">
+                    <h3>Gestion d'Entreprise Avicole</h3>
+                    <p>Developpez vos competences en gestion, comptabilite et marketing pour votre elevage.</p>
+                    <span class="product-price">Programme avance</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F33E;</div>
+                <div class="product-content">
+                    <h3>Fabrication de Provendes</h3>
+                    <p>Apprenez a formuler et fabriquer vos propres provendes pour reduire vos couts.</p>
+                    <span class="product-price">Programme specialise</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">&#x1F3C6;</div>
+                <div class="product-content">
+                    <h3>Formation Complete</h3>
+                    <p>Pack complet incluant tous les modules pour devenir un eleveur polyvalent et competent.</p>
+                    <span class="product-price">Pack complet</span>
+                    <a href="#" onclick="registerFormation()" class="product-btn">&#x1F393; S'inscrire</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenu de la Formation -->
+    <section class="service-detail">
+        <div class="service-detail-grid">
+            <div class="service-detail-content">
+                <h2>&#x1F4D6; Contenu de la Formation</h2>
+                <p>Notre programme de formation couvre tous les aspects essentiels pour reussir dans l'aviculture. Voici les principaux modules :</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Introduction a l'aviculture moderne</li>
+                    <li>&#x2705; Choix des souches et approvisionnement en poussins</li>
+                    <li>&#x2705; Amenagement du batiment d'elevage</li>
+                    <li>&#x2705; Alimentation et nutrition des volailles</li>
+                    <li>&#x2705; Gestion sanitaire et prevention des maladies</li>
+                    <li>&#x2705; Suivi de la croissance et performances</li>
+                    <li>&#x2705; Gestion economique et rentabilite</li>
+                    <li>&#x2705; Commercialisation et circuits de vente</li>
+                </ul>
+            </div>
+            <div class="service-detail-image">&#x1F4DA;</div>
+        </div>
+    </section>
+
+    <!-- Avantages de la Formation -->
+    <section class="service-detail" style="background: var(--white);">
+        <div class="service-detail-grid">
+            <div class="service-detail-image">&#x1F3C6;</div>
+            <div class="service-detail-content">
+                <h2>&#x1F3C6; Pourquoi Choisir Notre Formation ?</h2>
+                <p>Nos formations se distinguent par leur approche pratique et leur accompagnement personnalise.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Formateurs experts avec plus de 10 ans d'experience</li>
+                    <li>&#x2705; Formation 80% pratique, 20% theorique</li>
+                    <li>&#x2705; Visite de fermes modeles en activite</li>
+                    <li>&#x2705; Support de cours complet remis a chaque participant</li>
+                    <li>&#x2705; Certificat de formation reconnu</li>
+                    <li>&#x2705; Groupe WhatsApp d'entraide et de suivi</li>
+                    <li>&#x2705; Accompagnement post-formation gratuit</li>
+                    <li>&#x2705; Tarifs preferentiels sur nos produits</li>
+                </ul>
+                <a href="#" onclick="registerFormation()" class="btn btn-primary">&#x1F393; S'inscrire maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temoignages -->
+    <section class="products">
+        <div class="section-header">
+            <span class="section-tag">Temoignages</span>
+            <h2 class="section-title">Ce que Disent Nos Anciens Stagiaires</h2>
+            <p class="section-desc">Plus de 200 eleveurs formes et accompagnes dans leur reussite.</p>
+        </div>
+        <div class="products-showcase" style="max-width: 1000px;">
+            <div class="product-card" style="background: var(--cream);">
+                <div class="product-content">
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"Grace a la formation de Provenderie Yawal, j'ai pu lancer mon elevage de 500 poulets de chair. Aujourd'hui, j'en suis a ma 5eme bande et mon activite est rentable."</p>
+                    <h3>Kouassi Marcel</h3>
+                    <span class="product-price" style="font-size: 0.9rem; color: var(--text-light);">Eleveur a Abomey-Calavi</span>
+                </div>
+            </div>
+            <div class="product-card" style="background: var(--cream);">
+                <div class="product-content">
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"La formation m'a permis de comprendre les erreurs que je faisais. Depuis, mon taux de mortalite a considerablement baisse et mes pondeuses produisent beaucoup mieux."</p>
+                    <h3>Adjovi Celestine</h3>
+                    <span class="product-price" style="font-size: 0.9rem; color: var(--text-light);">Eleveuse a Porto-Novo</span>
+                </div>
+            </div>
+            <div class="product-card" style="background: var(--cream);">
+                <div class="product-content">
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"L'accompagnement post-formation est vraiment un plus. Je peux appeler les formateurs a tout moment pour des conseils. C'est comme avoir un expert a portee de main."</p>
+                    <h3>Dossou Emmanuel</h3>
+                    <span class="product-price" style="font-size: 0.9rem; color: var(--text-light);">Eleveur a Parakou</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Pret a Lancer Votre Carriere d'Eleveur ?</h2>
+        <p>Inscrivez-vous des maintenant a notre prochaine session de formation et beneficiez d'un tarif preferentiel.</p>
+        <a href="#" onclick="registerFormation()" class="btn">&#x1F393; S'inscrire a la Prochaine Session</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">&#x1F414;</div>
+                    <span class="logo-text">Provenderie <span>Yawal</span></span>
+                </a>
+                <p>Votre partenaire de confiance pour tous vos besoins en elevage. Qualite, expertise et accompagnement personnalise depuis plus de 10 ans.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/22901663153" title="WhatsApp">&#x1F4AC;</a>
+                    <a href="#" title="Facebook">&#x1F4D8;</a>
+                    <a href="mailto:fawazdeenbabatundefagbohoun@gmail.com" title="Email">&#x2709;&#xFE0F;</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html#provendes">Vente de Provendes</a></li>
+                    <li><a href="services.html#matieres-premieres">Matieres Premieres</a></li>
+                    <li><a href="services.html#accessoires">Accessoires</a></li>
+                    <li><a href="services.html#poussins">Distribution Poussins</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Accompagnement</h4>
+                <ul>
+                    <li><a href="formation.html">Formation Elevage</a></li>
+                    <li><a href="services.html#projets">Montage de Projets</a></li>
+                    <li><a href="services.html#conseil">Conseil Technique</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+22901663153">&#x1F4DE; 01 66 31 53 58</a></li>
+                    <li><a href="tel:+22901607417">&#x1F4DE; 01 60 74 17 85</a></li>
+                    <li><a href="mailto:fawazdeenbabatundefagbohoun@gmail.com">&#x2709;&#xFE0F; Email</a></li>
+                    <li><a href="contact.html">&#x1F4CD; Fifadji, Cotonou</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#xA9; 2025 Provenderie Yawal. Tous droits reserves. | IFU: 02023219963002</p>
+            <div class="footer-legal">
+                <a href="#">Mentions Legales</a>
+                <a href="#">Politique de Confidentialite</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20m%27inscrire%20a%20une%20formation." class="whatsapp-float" title="Contactez-nous sur WhatsApp">
+        &#x1F4AC;
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

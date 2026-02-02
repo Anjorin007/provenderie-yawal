@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services | Provenderie Yawal - Elevage au Benin</title>
+    <meta name="description" content="Decouvrez tous nos services : vente de provendes, matieres premieres, accessoires d'elevage, distribution de poussins, formation et conseil.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">&#x1F414;</div>
+            <span class="logo-text">Provenderie <span>Yawal</span></span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="formation.html">Formation</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="nav-cta">Contactez-nous</a></li>
+        </ul>
+        <div class="mobile-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Nos Services</h1>
+        <p>Des solutions completes pour accompagner votre projet d'elevage de A a Z</p>
+        <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span>/</span>
+            <span>Services</span>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="services" id="all-services">
+        <div class="services-grid">
+            <div class="service-card" id="matieres-premieres">
+                <div class="service-icon">&#x1F33E;</div>
+                <h3>Vente de Matieres Premieres</h3>
+                <p>Mais, soja, tourteaux, concentres et tous les ingredients necessaires a la fabrication de vos provendes.</p>
+                <a href="#" onclick="inquireService('Vente de Matieres Premieres')" class="service-link">Commander &#x2192;</a>
+            </div>
+            <div class="service-card" id="provendes">
+                <div class="service-icon">&#x1F37D;&#xFE0F;</div>
+                <h3>Provendes Pretes a l'Emploi</h3>
+                <p>Aliments complets pour poulets de chair, pondeuses, pintades et autres volailles, formules par nos experts.</p>
+                <a href="#" onclick="inquireService('Provendes Pretes a l Emploi')" class="service-link">Commander &#x2192;</a>
+            </div>
+            <div class="service-card" id="accessoires">
+                <div class="service-icon">&#x1F527;</div>
+                <h3>Accessoires d'Elevage</h3>
+                <p>Abreuvoirs, mangeoires, lampes chauffantes, cages et tout l'equipement pour votre exploitation.</p>
+                <a href="#" onclick="inquireService('Accessoires d Elevage')" class="service-link">Commander &#x2192;</a>
+            </div>
+            <div class="service-card" id="poussins">
+                <div class="service-icon">&#x1F425;</div>
+                <h3>Distribution de Poussins</h3>
+                <p>Poussins d'un jour et sujets adultes de qualite superieure, vaccines et certifies.</p>
+                <a href="#" onclick="inquireService('Distribution de Poussins')" class="service-link">Commander &#x2192;</a>
+            </div>
+            <div class="service-card" id="projets">
+                <div class="service-icon">&#x1F4CB;</div>
+                <h3>Montage de Projets</h3>
+                <p>Etude de faisabilite, business plan et accompagnement dans le montage de votre projet d'elevage.</p>
+                <a href="#" onclick="inquireService('Montage de Projets')" class="service-link">Demander un devis &#x2192;</a>
+            </div>
+            <div class="service-card" id="conseil">
+                <div class="service-icon">&#x1F4CA;</div>
+                <h3>Conseil & Suivi Technique</h3>
+                <p>Accompagnement personnalise, visites sur site et conseils d'experts pour optimiser votre production.</p>
+                <a href="#" onclick="inquireService('Conseil et Suivi Technique')" class="service-link">Demander un devis &#x2192;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Matieres Premieres -->
+    <section class="service-detail" id="detail-matieres">
+        <div class="service-detail-grid">
+            <div class="service-detail-content">
+                <h2>&#x1F33E; Matieres Premieres de Qualite</h2>
+                <p>Nous vous fournissons toutes les matieres premieres necessaires a la fabrication de vos provendes. Nos produits sont soigneusement selectionnes pour garantir une alimentation optimale a vos animaux.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Mais jaune et blanc de qualite superieure</li>
+                    <li>&#x2705; Soja et tourteau de soja</li>
+                    <li>&#x2705; Concentres proteiques</li>
+                    <li>&#x2705; Complements mineraux et vitamines</li>
+                    <li>&#x2705; Farine de poisson</li>
+                    <li>&#x2705; Son de ble et autres cereales</li>
+                </ul>
+                <a href="#" onclick="inquireService('Matieres Premieres')" class="btn btn-primary">&#x1F4DE; Commander maintenant</a>
+            </div>
+            <div class="service-detail-image">&#x1F33D;</div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Provendes -->
+    <section class="service-detail" style="background: var(--white);" id="detail-provendes">
+        <div class="service-detail-grid">
+            <div class="service-detail-image">&#x1F414;</div>
+            <div class="service-detail-content">
+                <h2>&#x1F37D;&#xFE0F; Provendes Pretes a l'Emploi</h2>
+                <p>Nos provendes sont formulees par des experts en nutrition animale pour garantir une croissance optimale et une production maximale de vos volailles.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Provende demarrage (0-3 semaines)</li>
+                    <li>&#x2705; Provende croissance (3-6 semaines)</li>
+                    <li>&#x2705; Provende finition (6+ semaines)</li>
+                    <li>&#x2705; Provende pondeuses</li>
+                    <li>&#x2705; Provende pintades et dindons</li>
+                    <li>&#x2705; Formulations personnalisees sur demande</li>
+                </ul>
+                <a href="#" onclick="inquireService('Provendes Pretes a l Emploi')" class="btn btn-primary">&#x1F4DE; Commander maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Accessoires -->
+    <section class="service-detail" id="detail-accessoires">
+        <div class="service-detail-grid">
+            <div class="service-detail-content">
+                <h2>&#x1F527; Accessoires d'Elevage</h2>
+                <p>Equipez votre exploitation avec du materiel de qualite professionnelle. Nous proposons une gamme complete d'accessoires pour tous types d'elevage avicole.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Abreuvoirs automatiques et manuels</li>
+                    <li>&#x2705; Mangeoires lineaires et circulaires</li>
+                    <li>&#x2705; Lampes chauffantes et radiants</li>
+                    <li>&#x2705; Pondoirs et nids</li>
+                    <li>&#x2705; Cages et enclos</li>
+                    <li>&#x2705; Equipements de nettoyage et desinfection</li>
+                </ul>
+                <a href="#" onclick="inquireService('Accessoires d Elevage')" class="btn btn-primary">&#x1F4DE; Commander maintenant</a>
+            </div>
+            <div class="service-detail-image">&#x1F527;</div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Poussins -->
+    <section class="service-detail" style="background: var(--white);" id="detail-poussins">
+        <div class="service-detail-grid">
+            <div class="service-detail-image">&#x1F423;</div>
+            <div class="service-detail-content">
+                <h2>&#x1F425; Distribution de Poussins</h2>
+                <p>Nous vous fournissons des poussins d'un jour de souches performantes, vaccines et en parfaite sante. La qualite de vos poussins determine la reussite de votre elevage.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Poussins chair (Cobb, Ross, Hubbard)</li>
+                    <li>&#x2705; Poussins pondeuses (Lohmann, Hy-Line)</li>
+                    <li>&#x2705; Pintadeaux</li>
+                    <li>&#x2705; Dindonneaux</li>
+                    <li>&#x2705; Vaccination complete incluse</li>
+                    <li>&#x2705; Livraison securisee</li>
+                </ul>
+                <a href="#" onclick="inquireService('Distribution de Poussins')" class="btn btn-primary">&#x1F4DE; Reserver maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Projets -->
+    <section class="service-detail" id="detail-projets">
+        <div class="service-detail-grid">
+            <div class="service-detail-content">
+                <h2>&#x1F4CB; Montage de Projets</h2>
+                <p>Vous souhaitez lancer votre projet d'elevage ? Nos experts vous accompagnent dans toutes les etapes, de l'etude de faisabilite au lancement de votre activite.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Etude de faisabilite complete</li>
+                    <li>&#x2705; Business plan detaille</li>
+                    <li>&#x2705; Plan d'implantation du batiment</li>
+                    <li>&#x2705; Budget previsionnel</li>
+                    <li>&#x2705; Accompagnement pour les financements</li>
+                    <li>&#x2705; Suivi de la mise en place</li>
+                </ul>
+                <a href="#" onclick="inquireService('Montage de Projets')" class="btn btn-primary">&#x1F4DE; Demander un devis</a>
+            </div>
+            <div class="service-detail-image">&#x1F4C8;</div>
+        </div>
+    </section>
+
+    <!-- Service Detail: Conseil -->
+    <section class="service-detail" style="background: var(--white);" id="detail-conseil">
+        <div class="service-detail-grid">
+            <div class="service-detail-image">&#x1F4CA;</div>
+            <div class="service-detail-content">
+                <h2>&#x1F4CA; Conseil & Suivi Technique</h2>
+                <p>Beneficiez de l'expertise de nos techniciens pour optimiser votre production. Nous vous accompagnons tout au long de votre cycle d'elevage.</p>
+                <ul class="service-detail-list">
+                    <li>&#x2705; Visites techniques sur site</li>
+                    <li>&#x2705; Diagnostic de votre elevage</li>
+                    <li>&#x2705; Conseils en nutrition et sante animale</li>
+                    <li>&#x2705; Optimisation des performances</li>
+                    <li>&#x2705; Gestion sanitaire et preventive</li>
+                    <li>&#x2705; Support telephonique permanent</li>
+                </ul>
+                <a href="#" onclick="inquireService('Conseil et Suivi Technique')" class="btn btn-primary">&#x1F4DE; Prendre rendez-vous</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Besoin d'un Service Personnalise ?</h2>
+        <p>Notre equipe est a votre disposition pour repondre a toutes vos questions et vous proposer des solutions adaptees.</p>
+        <a href="contact.html" class="btn">&#x1F4DE; Contactez-nous</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">&#x1F414;</div>
+                    <span class="logo-text">Provenderie <span>Yawal</span></span>
+                </a>
+                <p>Votre partenaire de confiance pour tous vos besoins en elevage. Qualite, expertise et accompagnement personnalise depuis plus de 10 ans.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/22901663153" title="WhatsApp">&#x1F4AC;</a>
+                    <a href="#" title="Facebook">&#x1F4D8;</a>
+                    <a href="mailto:fawazdeenbabatundefagbohoun@gmail.com" title="Email">&#x2709;&#xFE0F;</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#provendes">Vente de Provendes</a></li>
+                    <li><a href="#matieres-premieres">Matieres Premieres</a></li>
+                    <li><a href="#accessoires">Accessoires</a></li>
+                    <li><a href="#poussins">Distribution Poussins</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Accompagnement</h4>
+                <ul>
+                    <li><a href="formation.html">Formation Elevage</a></li>
+                    <li><a href="#projets">Montage de Projets</a></li>
+                    <li><a href="#conseil">Conseil Technique</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+22901663153">&#x1F4DE; 01 66 31 53 58</a></li>
+                    <li><a href="tel:+22901607417">&#x1F4DE; 01 60 74 17 85</a></li>
+                    <li><a href="mailto:fawazdeenbabatundefagbohoun@gmail.com">&#x2709;&#xFE0F; Email</a></li>
+                    <li><a href="contact.html">&#x1F4CD; Fifadji, Cotonou</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#xA9; 2025 Provenderie Yawal. Tous droits reserves. | IFU: 02023219963002</p>
+            <div class="footer-legal">
+                <a href="#">Mentions Legales</a>
+                <a href="#">Politique de Confidentialite</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/22901663153?text=Bonjour%20Provenderie%20Yawal%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20vos%20services." class="whatsapp-float" title="Contactez-nous sur WhatsApp">
+        &#x1F4AC;
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
